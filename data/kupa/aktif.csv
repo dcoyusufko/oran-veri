@@ -1,1 +1,19 @@
 Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,AvgH,AvgD,AvgA,Avg>2.5,Avg<2.5,MaxH,MaxD,MaxA,Max>2.5,Max<2.5,PSH,PSD,PSA,P>2.5,P<2.5,Kickoff,EventId,Sport
+ECL,17/12/2026,20:00,AS Monaco,Lincoln Red Imps FC,,,1.02,17.94,46.75,1.13,5.43,1.07,27.00,85.00,1.14,5.46,1.07,21.00,50.00,,,2026-12-17T20:00:00Z,ed54680a77b530cac7b71cd152fb638d,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Ajax,Getafe,,,1.45,4.52,6.22,1.58,2.31,1.50,4.87,7.00,1.63,2.41,1.42,4.87,6.66,,,2026-12-17T20:00:00Z,227b2860f45200bd1ffd98bf92f1b785,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Atalanta BC,Mjällby AIF,,,1.18,7.11,12.89,1.32,3.25,1.21,7.80,15.00,1.32,3.26,1.19,7.19,12.24,,,2026-12-17T20:00:00Z,6dc9acb91f2df51f94f63a8ddc2a6b3f,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FC Lugano,Sint Truiden,,,2.11,3.62,3.10,1.56,2.33,2.22,3.90,3.27,1.61,2.45,2.11,3.77,3.19,,,2026-12-17T20:00:00Z,3c1656f648edd2a10ed8707c55655af2,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FC Midtjylland,Hajduk Split,,,1.60,4.08,5.02,1.65,2.17,1.65,4.40,5.50,1.71,2.28,1.59,4.19,5.24,,,2026-12-17T20:00:00Z,9ad4edc5fa3c819130b3664c02160aff,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FC Nordsjaelland,KuPS Kuopio,,,1.12,8.46,17.44,1.29,3.38,1.16,9.70,21.00,1.30,3.40,1.13,9.16,15.93,,,2026-12-17T20:00:00Z,10fd5c497504ede7ee05ca45e9a5beef,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FC Twente Enschede,FC Kairat,,,1.17,7.27,13.03,1.33,3.21,1.20,8.20,15.00,1.33,3.23,1.17,7.55,13.10,,,2026-12-17T20:00:00Z,769ad7f91029eea484eeac72017fe866,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FK Borac Banja Luka,Riga FC,,,2.03,3.54,3.38,1.66,2.16,2.09,3.85,3.55,1.72,2.25,2.04,3.59,3.51,,,2026-12-17T20:00:00Z,c4529f036d46ff186e78e6caad4e0852,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FK Jablonec,FC Iberia 1999,,,1.42,4.54,6.75,1.64,2.19,1.48,4.90,7.21,1.68,2.26,1.48,4.42,6.40,,,2026-12-17T20:00:00Z,a0238702c5db76bd4be4524c5416f7e3,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,FK Kauno Žalgiris,SC Freiburg,,,10.23,5.66,1.26,1.57,2.33,12.50,6.20,1.30,1.62,2.42,9.22,5.77,1.28,,,2026-12-17T20:00:00Z,85570e402012366d07aac06816743d91,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Gent,SK Brann,,,1.64,4.12,4.58,1.52,2.44,1.70,4.40,4.89,1.55,2.52,1.67,4.20,4.51,,,2026-12-17T20:00:00Z,1357e9782cf16f6d9cc532bd9ce260bf,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Inter Club d'Escaldes,AGF Aarhus,,,5.38,4.29,1.53,1.61,2.25,5.85,4.55,1.58,1.68,2.38,4.99,4.50,1.57,,,2026-12-17T20:00:00Z,1bd7aa1e3f60563a1a32de29f80587e9,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,PFC CSKA Sofia,FC Thun,,,1.68,3.94,4.46,1.58,2.32,1.75,4.20,4.71,1.62,2.40,1.66,4.13,4.68,,,2026-12-17T20:00:00Z,e5a9bc88e18d49fd74c1336bb8f9ba01,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Pafos FC,Hearts,,,2.23,3.63,2.86,1.59,2.29,2.40,3.90,3.05,1.62,2.38,2.30,3.84,2.80,,,2026-12-17T20:00:00Z,41479351149319309a91b42fafd352b6,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Panathinaikos FC,Brighton and Hove Albion,,,4.04,3.61,1.82,1.80,1.96,4.30,3.85,1.89,1.88,2.03,4.22,3.71,1.82,,,2026-12-17T20:00:00Z,51e2451bc77c91fa96dad326642e22a9,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Red Star Belgrade,Trabzonspor,,,2.33,3.48,2.81,1.62,2.23,2.48,3.70,2.97,1.66,2.30,2.38,3.65,2.79,,,2026-12-17T20:00:00Z,5d6ee5c808bd63367280e97a4d7c4c5a,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,SC Braga,KF Egnatia,,,1.23,5.95,11.60,1.50,2.48,1.27,6.40,13.50,1.51,2.48,1.27,5.56,10.15,,,2026-12-17T20:00:00Z,1540d70c35405743fea662bf56aecd3b,soccer_uefa_europa_conference_league
+ECL,17/12/2026,20:00,Universitatea Craiova,FC Copenhagen,,,2.48,3.29,2.74,1.94,1.83,2.64,3.41,2.90,2.01,1.89,2.52,3.41,2.76,1.94,1.88,2026-12-17T20:00:00Z,250ed6ff49707e9c39e57916d695d6e7,soccer_uefa_europa_conference_league
